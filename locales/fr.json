@@ -1,0 +1,19 @@
+{
+    "app_title": "Suivi des Compétences",
+    "add_skill": "Ajouter une Compétence",
+    "start_activity": "Commencer une Activité",
+    "progress": "Progrès",
+    "settings": "Paramètres",
+    "language": "Langue",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "skill_name": "Nom de la Compétence",
+    "description": "Description",
+    "category": "Catégorie",
+    "time_spent": "Temps Passé",
+    "level": "Niveau",
+    "experience": "Expérience"
+}
+

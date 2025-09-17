@@ -1,0 +1,19 @@
+{
+    "app_title": "Rastreador de Habilidades",
+    "add_skill": "Agregar Habilidad",
+    "start_activity": "Iniciar Actividad",
+    "progress": "Progreso",
+    "settings": "Configuración",
+    "language": "Idioma",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "skill_name": "Nombre de Habilidad",
+    "description": "Descripción",
+    "category": "Categoría",
+    "time_spent": "Tiempo Dedicado",
+    "level": "Nivel",
+    "experience": "Experiencia"
+}
+

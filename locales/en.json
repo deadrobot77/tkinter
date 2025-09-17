@@ -1,0 +1,19 @@
+{
+    "app_title": "Skill Tracker",
+    "add_skill": "Add Skill",
+    "start_activity": "Start Activity",
+    "progress": "Progress",
+    "settings": "Settings",
+    "language": "Language",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "skill_name": "Skill Name",
+    "description": "Description",
+    "category": "Category",
+    "time_spent": "Time Spent",
+    "level": "Level",
+    "experience": "Experience"
+}
+
